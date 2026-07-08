@@ -1,0 +1,15 @@
+<svg width="520" height="128" viewBox="0 0 520 128" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">NETO SHINERAY</title>
+  <desc id="desc">Logotipo premium NETO SHINERAY</desc>
+  <rect width="520" height="128" rx="18" fill="#08090B"/>
+  <path d="M38 88L65 38H92L119 88H95L88 74H69L62 88H38Z" fill="#E30613"/>
+  <path d="M76 58L71 67H86L81 58C80 56 79 53 78 50C77 53 77 56 76 58Z" fill="white"/>
+  <path d="M130 40H150L180 70V40H202V88H183L152 58V88H130V40Z" fill="white"/>
+  <path d="M215 40H267V56H237V58H263V71H237V72H268V88H215V40Z" fill="white"/>
+  <path d="M277 40H335V57H317V88H295V57H277V40Z" fill="white"/>
+  <path d="M366 89C350 89 339 79 339 64C339 49 350 39 366 39C382 39 393 49 393 64C393 79 382 89 366 89ZM366 72C370 72 372 69 372 64C372 59 370 56 366 56C362 56 360 59 360 64C360 69 362 72 366 72Z" fill="white"/>
+  <path d="M410 42H480" stroke="#E30613" stroke-width="4" stroke-linecap="round"/>
+  <path d="M410 63H462" stroke="white" stroke-width="4" stroke-linecap="round"/>
+  <path d="M410 84H493" stroke="#E30613" stroke-width="4" stroke-linecap="round"/>
+  <text x="38" y="112" fill="#A8ADB7" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2">ESPECIALISTA EM SHINERAY</text>
+</svg>

@@ -1,0 +1,290 @@
+@media (max-width: 1100px) {
+  :root {
+    --container: min(100% - 32px, 960px);
+  }
+
+  .nav {
+    grid-template-columns: auto auto auto;
+    justify-content: space-between;
+  }
+
+  .nav-panel {
+    gap: 18px;
+  }
+
+  .hero__content,
+  .split,
+  .finance-grid,
+  .location-grid,
+  .faq-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__content {
+    gap: 30px;
+    padding-top: 118px;
+  }
+
+  .hero-card {
+    align-self: auto;
+    max-width: 420px;
+  }
+
+  .hero-card__avatar {
+    max-height: 220px;
+    object-position: center 18%;
+  }
+
+  .about__image {
+    max-width: 560px;
+  }
+
+  .process-grid,
+  .models-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .benefits-grid,
+  .promo-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .slider-track {
+    grid-auto-columns: calc((100% - 18px) / 2);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .section {
+    padding: 82px 0;
+  }
+
+  .site-header {
+    padding: 12px 0;
+  }
+
+  .brand,
+  .brand img {
+    width: 148px;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+    order: 3;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .nav-panel {
+    position: fixed;
+    top: 72px;
+    right: 16px;
+    left: 16px;
+    display: grid;
+    justify-content: stretch;
+    gap: 0;
+    padding: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: var(--radius);
+    background: rgba(8, 9, 11, 0.94);
+    box-shadow: 0 24px 70px rgba(0, 0, 0, 0.28);
+    backdrop-filter: blur(18px);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-10px);
+    transition: opacity 0.22s ease, transform 0.22s ease;
+  }
+
+  .nav-panel.is-open {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .nav-panel a {
+    padding: 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .nav-panel a:last-child {
+    border-bottom: 0;
+  }
+
+  .hero {
+    min-height: auto;
+  }
+
+  .hero__content {
+    min-height: auto;
+    padding: 118px 0 68px;
+  }
+
+  .hero__media img {
+    object-position: 68% center;
+  }
+
+  .hero__veil {
+    background:
+      linear-gradient(180deg, rgba(5, 6, 8, 0.88) 0%, rgba(5, 6, 8, 0.82) 45%, rgba(5, 6, 8, 0.92) 100%),
+      linear-gradient(90deg, rgba(5, 6, 8, 0.92), rgba(5, 6, 8, 0.38));
+  }
+
+  .hero h1 {
+    font-size: clamp(3.5rem, 18vw, 5.6rem);
+  }
+
+  .hero__actions,
+  .trust-strip {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .proof-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process-grid,
+  .models-grid,
+  .benefits-grid,
+  .promo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .promo-card {
+    max-width: 520px;
+    margin: 0 auto;
+  }
+
+  .finance-points div {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .slider-track {
+    grid-auto-columns: 86%;
+  }
+
+  .location-grid {
+    gap: 28px;
+  }
+
+  .map-card iframe {
+    height: 340px;
+  }
+
+  .cookie-banner {
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+    max-width: none;
+  }
+
+  .floating-whatsapp {
+    right: 16px;
+    bottom: 92px;
+  }
+}
+
+@media (max-width: 560px) {
+  :root {
+    --container: calc(100% - 24px);
+  }
+
+  .section {
+    padding: 68px 0;
+  }
+
+  .hero__content {
+    padding-top: 104px;
+  }
+
+  .hero h1 {
+    font-size: clamp(3rem, 17vw, 4.8rem);
+  }
+
+  .hero__lead {
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+
+  .hero-card {
+    padding: 14px;
+  }
+
+  .hero-card__avatar {
+    max-height: 200px;
+  }
+
+  .section-heading h2,
+  .section-copy h2,
+  .final-cta h2 {
+    font-size: clamp(2rem, 10vw, 3.1rem);
+    line-height: 1.02;
+  }
+
+  .about__seal {
+    right: 10px;
+    bottom: 10px;
+    width: calc(100% - 20px);
+  }
+
+  .value-list div {
+    grid-template-columns: 42px 1fr;
+    gap: 4px 12px;
+  }
+
+  .value-list span {
+    font-size: 2.2rem;
+  }
+
+  .process-card,
+  .testimonial,
+  .lead-form,
+  .benefit-card {
+    padding: 20px;
+  }
+
+  .model-card__body {
+    padding: 18px;
+  }
+
+  .model-card li {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .promo-card div {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .slider-track {
+    grid-auto-columns: 92%;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cookie-banner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .floating-whatsapp {
+    width: 54px;
+    height: 54px;
+  }
+}
